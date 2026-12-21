@@ -281,7 +281,7 @@ if((stg1+stg1).includes(stg2)){
     console.log("rotation");
 }
 else{
-console.log("rotation");
+console.log("not rotation");
 }
 
 // WAP to Capitalize First Letter of a String
